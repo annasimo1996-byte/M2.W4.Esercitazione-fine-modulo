@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <img src="img/Logo.png"
+            alt="Logo del sito JobFinder raffigurante una lente di ingrandimento con una valigetta al centro, che rappresenta la ricerca di opportunità lavorative">
+
+        <div id="headerText">
+            <h1>
+                <span>Job</span>
+                <span>Finder</span>
+            </h1>
+            <h2>Find the right job for you</h2>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="search">
+            <div class="field">
+                <span class="icon">🔍</span>
+                <input type="text" id="job" placeholder="What are you looking for?">
+            </div>
+            <div class="field">
+                <span class="icon">📍</span>
+                <input type="text" id="location" placeholder="Where?">
+            </div>
+            <button id="btn" type="button">Search</button>
+        </section>
+
+        <section id="results-info">
+            <span id="totale"></span>
+           <span id="totale-num"></span>
+        </section>
+
+        <section id="results-table">
+            <table>
+                <tbody id="jobs-table-body"></tbody>
+            </table>
+        </section>
+
+    </main>
+    <footer>
+        <section id="contact">
+            <h3>Contact</h3>
+            <address>
+                <i data-lucide="map-pin-house" class="icon-svg"></i>
+                94105 CA 45 Opportunity Street,<br>
+                San Francisco, United States
+            </address>
+            <i data-lucide="send" class="icon-svg"></i>
+            <a href="mailto:support@jobfinder.com?subject=JobFinder%20Support">support@jobfinder.com</a>
+        </section>
+
+        <section id="link">
+            <h3>Quick Link</h3>
+            <ul>
+                <li><a href="#">Career</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Recent Jobs</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </section>
+
+        <section id="social">
+            <h3>Social Share</h3>
+            <i data-lucide="instagram" class="icon-svg"></i>
+            <i data-lucide="facebook" class="icon-svg"></i>
+            <i data-lucide="youtube" class="icon-svg"></i>
+            <i data-lucide="twitter" class="icon-svg"></i>
+        </section>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
